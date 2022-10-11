@@ -1,0 +1,3 @@
+Testen
+
+Bij de testfase heb ik gezorgd dat er een link naar de uitgewerkte opdracht staat in mij about en in de read me. Bijna alle layouts zien er prima uit op verschillende schermen. Alleen bij advanced layout 8 kan je naar rechts scrollen omdat het gele vlak te lang is. Bij het testen viel me op dat alles er hetzelfde uitziet als toen ik het heb gemaakt. Ik denk dat dit komt doordat ik het grid heb gebruikt en vaak de live versie van de website heb gecheckt. 
