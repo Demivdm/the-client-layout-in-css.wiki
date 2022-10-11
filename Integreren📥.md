@@ -1,0 +1,3 @@
+Intergreren
+
+Na het namaken van een van de voorbeelden heb ik mijn code gepusht naar de repository, zodat je de layouts ook online kan zien. Bij basic layout 1 tm 3 heb ik alleen de grid rows en colums aangegeven. vanaf layout 3 ben ik begonnen met werken met een grid area om alle elementen via een variabel op de juiste plek te zetten. De basic layouts kwam ik opzich nog wel goed uit. Na het implenmenteren van de grid bij de advanced layouts ben ik uiteindelijk over gegaan op het uitproberen van verschillende groottes om de elementen in positie te krijgen. Bij de basic layouts had ik een duidelijker idee had van wat ik moest doen en hoe ik dit moest doen. Bij de advanced layouts heb  ik veel nieuwe dingen uitgeprobeerd zoals clips paths en transform.
