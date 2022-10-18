@@ -1,7 +1,11 @@
-Bekijk hier de wiki
+Neem eens een kijkje door mijn wiki👀
 
-Analyseren
-Ontwerpen
-Bouwen
-Integreren
-Testen
+* [Analyseren🔎](https://github.com/Demivdm/the-client-layout-in-css/wiki/Analyseren%F0%9F%94%8E)
+
+* [Ontwerpen✏](https://github.com/Demivdm/the-client-layout-in-css/wiki/Ontwerpen%E2%9C%8F)
+
+* [Bouwen🛠](https://github.com/Demivdm/the-client-layout-in-css/wiki/Bouwen%F0%9F%9B%A0)
+
+* [Integreren📥](https://github.com/Demivdm/the-client-layout-in-css/wiki/Integreren%F0%9F%93%A5)
+
+* [Testen🧩](https://github.com/Demivdm/the-client-layout-in-css/wiki/Testen%F0%9F%A7%A9)
