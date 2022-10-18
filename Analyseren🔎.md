@@ -1,3 +1,3 @@
-Analyseren
+# Analyseren
 
 Ik ben gaan analyseren door de opdracht te forken naar mijn eigen repository. Vervolgens heb ik besloten dat ik de layouts in volgorde ging maken, van basic naar advanced. Daarna heb ik een planning gemaakt hoe ik dit ga aanpakken. Ik heb de layouts verdeeld over een aantal dagen aangezien ik niet de tijd had om alle layouts binnen een dag te maken. Toen de planning af was ben ik begonnen met het ontwerpen. Lees hier meer over de LINK
